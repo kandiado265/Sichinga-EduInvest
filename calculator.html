@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Interest Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>EduInvest</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+    <section class="content">
+        <h2>Interest Calculator</h2>
+        <p>Estimate how your savings can grow over time.</p>
+        <input type="number" id="amount" placeholder="Amount (MWK)">
+        <input type="number" id="rate" placeholder="Annual Interest Rate (%)">
+        <input type="number" id="years" placeholder="Years">
+        <button onclick="calculateInterest()">Calculate</button>
+        <p id="result"></p>
+    </section>
+    <footer>
+        <p>© 2025 EduInvest. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

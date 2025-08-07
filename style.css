@@ -1,0 +1,92 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e0f7fa, #e1bee7);
+    color: #333;
+}
+
+header {
+    background: #512da8;
+    color: white;
+    padding: 1em;
+    text-align: center;
+    animation: slideIn 1s ease-out;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 3em;
+    text-align: center;
+    background: #ede7f6;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 1em;
+    padding: 0.75em 1.5em;
+    background: #7e57c2;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.cta:hover {
+    background: #5e35b1;
+}
+
+.content {
+    padding: 2em;
+    max-width: 600px;
+    margin: auto;
+    animation: fadeIn 2s ease;
+}
+
+input, button {
+    display: block;
+    width: 100%;
+    margin: 1em 0;
+    padding: 0.75em;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #512da8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #311b92;
+}
+
+footer {
+    background: #4527a0;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: 2em;
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-100px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
